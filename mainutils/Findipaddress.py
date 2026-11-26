@@ -64,11 +64,11 @@ while True:
     ip = input("anonim-channel@Root:~$ ВВЕДИТЕ ЖЕЛАЕМЫЙ АЙПИ: ")
     get_ip_info(ip)
 
-    choice = input("anonim-channel@Root:~$ ЖЕЛАЕТЕ ПРОДОЛЖИТЬ? (да/нет): ")
-    if choice == "да" or choice == "yes":
+    choice = input("anonim-channel@Root:~$ ЖЕЛАЕТЕ ПРОДОЛЖИТЬ? (y/n): ")
+    if choice == "да" or choice == "yes" or choice == "y":
         print("-" * 80)
         continue
-    elif choice == "нет" or choice == "no":    
+    elif choice == "нет" or choice == "no" or choice == "n":    
         print("anonim-channel@Root:~$ КАНАЛ СВЯЗИ ЗАКРЫТ ОПЕРАЦИЯ ЗАВЕРШЕНА!!!")
         break
     else:
